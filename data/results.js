@@ -55,7 +55,7 @@ window.SKATE_DATA = {
     ],
     "website": "gina-beda-icedance.com"
   },
-  "updated": "2026-11-07",
+  "updated": "2026-12-09",
   "scope_notes": "Covers seasons 2024/25 to 2026/27 (up to 2026-11-07). In 2024/25 they competed at both levels: Junior at JGP Ankara, JGP Ljubljana, Budapest Trophy, Challenge Cup and Junior Worlds, and Senior everywhere else. From 2025/26 on, they compete only as Seniors. Earlier events that are left out: Worlds 2024 (32nd), Junior Worlds 2024 (14th), Ephesus Cup 2024 and Swiss Championships 2024 (junior), Bosphorus Cup 2023, Pavel Roman Memorial 2023, Swiss Open 2023, JGP Istanbul and Gdansk 2023. The list of events was cross-checked against the ISU bio competition list, the fsresults.info couple page and the rinkresults.com skater page. Per Wikipedia, they withdrew from Nepela Memorial 2025 and Trialeti Trophy 2025 because of Zehnder's minor foot surgery.",
   "competitions": [
     {
@@ -936,6 +936,48 @@ window.SKATE_DATA = {
       ],
       "level": "Senior",
       "verified": true
+    },
+    {
+      "id": "edusport-trophy-2026",
+      "season": "2026/27",
+      "name": "EduSport Trophy 2026 (8th)",
+      "short": "EduSport Trophy 2026",
+      "city": "Bucharest (Otopeni)",
+      "country": "ROU",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "type": "International",
+      "level": "Senior",
+      "place": 2,
+      "participants": 14,
+      "total": 178.0,
+      "segments": [
+        {
+          "name": "Rhythm Dance",
+          "place": 3,
+          "score": 72.17,
+          "tes": 42.45,
+          "pcs": 29.72,
+          "deductions": 0.0
+        },
+        {
+          "name": "Free Dance",
+          "place": 2,
+          "score": 105.83,
+          "tes": 59.65,
+          "pcs": 46.18,
+          "deductions": 0.0
+        }
+      ],
+      "notes": "Silver, senior ice dance. RD 08.12.2026 (3rd), FD 09.12.2026 (2nd). 14 couples classified, 2 more withdrew. The event ran 07.-13.12.2026 at the Tiriac Arena in Otopeni.",
+      "sources": [
+        "https://www.frponline.ro/html2/edust2026/index.htm",
+        "https://www.frponline.ro/html2/edust2026/CAT003RS.htm",
+        "https://www.frponline.ro/html2/edust2026/SEG005.htm",
+        "https://www.frponline.ro/html2/edust2026/SEG006.htm"
+      ],
+      "verified": true,
+      "instagram": []
     }
   ]
 };
