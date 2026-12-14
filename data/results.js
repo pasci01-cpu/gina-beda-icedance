@@ -55,8 +55,8 @@ window.SKATE_DATA = {
     ],
     "website": "gina-beda-icedance.com"
   },
-  "updated": "2026-12-09",
-  "scope_notes": "Covers seasons 2024/25 to 2026/27 (up to 2026-11-07). In 2024/25 they competed at both levels: Junior at JGP Ankara, JGP Ljubljana, Budapest Trophy, Challenge Cup and Junior Worlds, and Senior everywhere else. From 2025/26 on, they compete only as Seniors. Earlier events that are left out: Worlds 2024 (32nd), Junior Worlds 2024 (14th), Ephesus Cup 2024 and Swiss Championships 2024 (junior), Bosphorus Cup 2023, Pavel Roman Memorial 2023, Swiss Open 2023, JGP Istanbul and Gdansk 2023. The list of events was cross-checked against the ISU bio competition list, the fsresults.info couple page and the rinkresults.com skater page. Per Wikipedia, they withdrew from Nepela Memorial 2025 and Trialeti Trophy 2025 because of Zehnder's minor foot surgery.",
+  "updated": "2026-12-14",
+  "scope_notes": "Covers seasons 2024/25 to 2026/27 (up to 2026-12-14). In 2024/25 they competed at both levels: Junior at JGP Ankara, JGP Ljubljana, Budapest Trophy, Challenge Cup and Junior Worlds, and Senior everywhere else. From 2025/26 on, they compete only as Seniors. Earlier events that are left out: Worlds 2024 (32nd), Junior Worlds 2024 (14th), Ephesus Cup 2024 and Swiss Championships 2024 (junior), Bosphorus Cup 2023, Pavel Roman Memorial 2023, Swiss Open 2023, JGP Istanbul and Gdansk 2023. The list of events was cross-checked against the ISU bio competition list, the fsresults.info couple page and the rinkresults.com skater page. Per Wikipedia, they withdrew from Nepela Memorial 2025 and Trialeti Trophy 2025 because of Zehnder's minor foot surgery.",
   "competitions": [
     {
       "id": "jgp-ankara-2024",
@@ -977,7 +977,14 @@ window.SKATE_DATA = {
         "https://www.frponline.ro/html2/edust2026/SEG006.htm"
       ],
       "verified": true,
-      "instagram": []
+      "instagram": [
+        {
+          "url": "https://www.instagram.com/gina.and.beda_icedance/p/Dg0G77QCCIZ/",
+          "account": "gina.and.beda_icedance",
+          "date": "2026-12-11",
+          "caption": "Comeback at the EduSport Trophy in Bucharest after Beda's spontaneous pneumothorax six weeks earlier and only two weeks back in training."
+        }
+      ]
     }
   ]
 };
