@@ -55,7 +55,7 @@
     ],
     "website": "gina-beda-icedance.com"
   },
-  "updated": "2026-12-14",
+  "updated": "2026-12-28",
   "scope_notes": "Covers seasons 2024/25 to 2026/27 (up to 2026-12-14). In 2024/25 they competed at both levels: Junior at JGP Ankara, JGP Ljubljana, Budapest Trophy, Challenge Cup and Junior Worlds, and Senior everywhere else. From 2025/26 on, they compete only as Seniors. Earlier events that are left out: Worlds 2024 (32nd), Junior Worlds 2024 (14th), Ephesus Cup 2024 and Swiss Championships 2024 (junior), Bosphorus Cup 2023, Pavel Roman Memorial 2023, Swiss Open 2023, JGP Istanbul and Gdansk 2023. The list of events was cross-checked against the ISU bio competition list, the fsresults.info couple page and the rinkresults.com skater page. Per Wikipedia, they withdrew from Nepela Memorial 2025 and Trialeti Trophy 2025 because of Zehnder's minor foot surgery.",
   "competitions": [
     {
@@ -985,6 +985,47 @@
           "caption": "Comeback at the EduSport Trophy in Bucharest after Beda's spontaneous pneumothorax six weeks earlier and only two weeks back in training."
         }
       ]
+    },
+    {
+      "id": "swiss-championships-2027-fribourg",
+      "season": "2026/27",
+      "name": "Swiss National Championships 2027, Fribourg",
+      "short": "Swiss Championships 2027",
+      "city": "Fribourg",
+      "country": "SUI",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "type": "National",
+      "level": "Senior",
+      "place": 1,
+      "participants": 1,
+      "total": 167.11,
+      "segments": [
+        {
+          "name": "Rhythm Dance",
+          "place": 1,
+          "score": 63.84,
+          "tes": 36.36,
+          "pcs": 27.48,
+          "deductions": 0.0
+        },
+        {
+          "name": "Free Dance",
+          "place": 1,
+          "score": 103.27,
+          "tes": 57.61,
+          "pcs": 45.66,
+          "deductions": 0.0
+        }
+      ],
+      "notes": "Swiss senior ice dance champions for the third time. Held in December 2026, so it counts in season 2026/27. RD 19.12.2026, FD 20.12.2026 at the BCF Arena. The only senior ice dance couple entered.",
+      "sources": [
+        "https://resultate.swissiceskating.ch/2026_2027/sm/SM_Seniors_Juniors/index.htm",
+        "https://resultate.swissiceskating.ch/2026_2027/sm/SM_Seniors_Juniors/CAT003RS.htm",
+        "https://resultate.swissiceskating.ch/2026_2027/sm/SM_Seniors_Juniors/SEG005.htm",
+        "https://resultate.swissiceskating.ch/2026_2027/sm/SM_Seniors_Juniors/SEG006.htm"
+      ],
+      "verified": true
     }
   ]
 }
